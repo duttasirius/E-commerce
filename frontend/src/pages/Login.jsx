@@ -147,7 +147,7 @@ const Login = () => {
           </p>
 
           <a
-            href="http://localhost:5174"
+            href="https://e-commerce-8ja9.vercel.app/"
             className="inline-block text-sm font-semibold text-black hover:underline"
           >
             Admin Login →
