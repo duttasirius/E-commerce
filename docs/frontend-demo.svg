@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">Forever E-Commerce customer experience demo</title>
+  <desc id="desc">A polished dark browser mockup showing a fashion storefront with an AI shopping assistant chat panel.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0d12"/><stop offset="1" stop-color="#171b24"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f5"/><stop offset="1" stop-color="#d7d9de"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-opacity=".25"/></filter>
+  </defs>
+  <rect width="1400" height="820" rx="34" fill="url(#bg)"/>
+  <rect x="55" y="55" width="1290" height="710" rx="24" fill="#fff" filter="url(#shadow)"/>
+  <rect x="55" y="55" width="1290" height="58" rx="24" fill="#17191f"/>
+  <circle cx="88" cy="84" r="7" fill="#ff5f57"/><circle cx="113" cy="84" r="7" fill="#ffbd2e"/><circle cx="138" cy="84" r="7" fill="#28c840"/>
+  <text x="185" y="91" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700" fill="#fff">FOREVER</text>
+  <text x="300" y="91" font-family="Inter,Arial,sans-serif" font-size="15" fill="#a4a7b0">Shop</text>
+  <text x="355" y="91" font-family="Inter,Arial,sans-serif" font-size="15" fill="#a4a7b0">Collections</text>
+  <text x="472" y="91" font-family="Inter,Arial,sans-serif" font-size="15" fill="#a4a7b0">New Arrivals</text>
+  <text x="1155" y="91" font-family="Inter,Arial,sans-serif" font-size="15" fill="#a4a7b0">Account</text>
+  <circle cx="1248" cy="84" r="17" fill="#252932"/>
+  <text x="1241" y="90" font-family="Arial,sans-serif" font-size="16" fill="#fff">🛒</text>
+
+  <rect x="90" y="145" width="730" height="570" rx="22" fill="#f7f7f8"/>
+  <text x="125" y="192" font-family="Inter,Arial,sans-serif" font-size="15" fill="#777b84">SPRING / SUMMER COLLECTION</text>
+  <text x="125" y="242" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="800" fill="#111318">Modern essentials.</text>
+  <text x="125" y="279" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="800" fill="#111318">Built for every day.</text>
+  <text x="125" y="318" font-family="Inter,Arial,sans-serif" font-size="17" fill="#656a73">Curated fashion, smart discovery and a frictionless checkout.</text>
+  <rect x="125" y="344" width="160" height="48" rx="24" fill="#111318"/>
+  <text x="157" y="375" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">Explore collection</text>
+
+  <rect x="125" y="425" width="205" height="220" rx="18" fill="url(#card)"/>
+  <rect x="350" y="425" width="205" height="220" rx="18" fill="#e7e9ee"/>
+  <rect x="575" y="425" width="205" height="220" rx="18" fill="#dfe2e7"/>
+  <text x="146" y="672" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#222">Minimal Overshirt</text>
+  <text x="146" y="697" font-family="Inter,Arial,sans-serif" font-size="14" fill="#6a6e76">₹2,499</text>
+  <text x="371" y="672" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#222">Classic Knit</text>
+  <text x="371" y="697" font-family="Inter,Arial,sans-serif" font-size="14" fill="#6a6e76">₹1,999</text>
+  <text x="596" y="672" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#222">Everyday Tee</text>
+  <text x="596" y="697" font-family="Inter,Arial,sans-serif" font-size="14" fill="#6a6e76">₹999</text>
+
+  <rect x="855" y="145" width="455" height="570" rx="22" fill="#111318"/>
+  <circle cx="895" cy="185" r="18" fill="#fff"/>
+  <text x="887" y="192" font-family="Arial,sans-serif" font-size="16" fill="#111318">✦</text>
+  <text x="925" y="185" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="800" fill="#fff">Forever AI Shopping Assistant</text>
+  <text x="925" y="208" font-family="Inter,Arial,sans-serif" font-size="13" fill="#9da1ab">Find products by intent, style or need</text>
+
+  <rect x="892" y="245" width="335" height="84" rx="18" fill="#242832"/>
+  <text x="917" y="275" font-family="Inter,Arial,sans-serif" font-size="14" fill="#cfd2d8">Hi! I can help you find the right</text>
+  <text x="917" y="298" font-family="Inter,Arial,sans-serif" font-size="14" fill="#cfd2d8">product, size or style.</text>
+
+  <rect x="1000" y="350" width="227" height="66" rx="18" fill="#fff"/>
+  <text x="1023" y="378" font-family="Inter,Arial,sans-serif" font-size="14" fill="#1a1d23">Show me a warm jacket</text>
+  <text x="1023" y="399" font-family="Inter,Arial,sans-serif" font-size="12" fill="#767b85">for everyday winter wear</text>
+
+  <rect x="892" y="440" width="335" height="116" rx="18" fill="#242832"/>
+  <text x="917" y="469" font-family="Inter,Arial,sans-serif" font-size="14" fill="#cfd2d8">Try the Insulated Utility Jacket.</text>
+  <text x="917" y="493" font-family="Inter,Arial,sans-serif" font-size="14" fill="#cfd2d8">It matches your request for warmth</text>
+  <text x="917" y="517" font-family="Inter,Arial,sans-serif" font-size="14" fill="#cfd2d8">and casual daily styling.</text>
+  <rect x="917" y="532" width="120" height="6" rx="3" fill="#6d7380"/>
+
+  <rect x="892" y="604" width="335" height="58" rx="29" fill="#fff"/>
+  <text x="915" y="639" font-family="Inter,Arial,sans-serif" font-size="14" fill="#858995">Ask about products…</text>
+  <circle cx="1188" cy="633" r="18" fill="#111318"/>
+  <text x="1181" y="640" font-family="Arial,sans-serif" font-size="15" fill="#fff">➜</text>
+</svg>
