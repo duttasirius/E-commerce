@@ -1,240 +1,170 @@
-# 🛍️ Forever — AI-Powered Full-Stack E-Commerce
+# 👗 Forever — AI Fashion E-Commerce
 
-<p align="center">
-  <strong>A production-deployed fashion commerce platform with an AI shopping assistant, customer storefront, admin dashboard, payments, media management, and a Node/Express API.</strong>
-</p>
+<p align="center"><img src="./docs/recruiter-hero.svg" alt="Forever recruiter overview" width="100%" /></p>
 
-<p align="center">
-  <a href="https://e-commerce-89x5.vercel.app/">Live Store</a> ·
-  <a href="https://e-commerce-8ja9.vercel.app/">Admin Dashboard</a> ·
-  <a href="https://e-commerce-two-azure-88.vercel.app/">API</a>
-</p>
+<p align="center"><strong>A production-deployed full-stack fashion commerce platform with an AI shopping assistant, customer storefront, dedicated admin dashboard, payments, media management and REST APIs.</strong></p>
 
-## ✨ Product Experience
+<p align="center"><a href="https://e-commerce-89x5.vercel.app/">🛍️ Live Store</a> · <a href="https://e-commerce-8ja9.vercel.app/">🔐 Admin Dashboard</a> · <a href="https://github.com/duttasirius/E-Commerce">💻 Source Code</a></p>
 
-The customer experience combines a modern fashion storefront with **AI-assisted product discovery**. Users can describe what they want in natural language instead of relying only on traditional filters and keywords.
+## ⚡ At a Glance
 
-![Forever customer storefront with AI shopping assistant](docs/frontend-demo.svg)
+| Area | Implementation |
+|---|---|
+| 🖥️ Storefront | React 19 + Vite + Tailwind CSS |
+| 🧑‍💼 Admin | Separate React + Vite dashboard |
+| ⚙️ Backend | Node.js + Express 5 REST API |
+| 🗄️ Database | MongoDB + Mongoose |
+| 🤖 AI | Google Gemini shopping assistant |
+| 🔐 Auth | JWT + bcrypt |
+| 💳 Payments | Stripe + Razorpay |
+| ☁️ Media | Cloudinary |
+| 📧 Communication | Nodemailer + EmailJS |
+| ☁️ Deployment | Independent Vercel projects |
 
-> **AI shopping assistant:** helps users discover products by intent, style, use case, and natural-language requests.
+## 🚀 What I Built
 
-## 🧑‍💻 Admin Experience
+Forever is structured as a real commerce monorepo with independently deployable customer, admin and backend applications.
 
-A dedicated admin application provides a separate interface for managing the commerce operation — products, orders, inventory-oriented workflows, and store activity.
+```text
+Customer Store ──┐
+                 ├── Express API ── MongoDB
+Admin Dashboard ─┘       │
+                         ├── Cloudinary
+                         ├── Stripe / Razorpay
+                         ├── Gemini AI
+                         └── Email services
+```
 
-![Forever admin dashboard](docs/admin-demo.svg)
+### 🤖 AI Shopping Assistant
 
-## 🚀 Live Demo
+Customers can describe what they want conversationally instead of relying only on traditional keyword search. The assistant is integrated into the actual shopping experience and returns product discovery results rather than acting as a standalone chatbot.
 
-| Application | Live URL |
-| --- | --- |
-| 🛒 **Customer Store** | [Open Store](https://e-commerce-89x5.vercel.app/) |
-| 🔐 **Admin Dashboard** | [Open Admin](https://e-commerce-8ja9.vercel.app/) |
-| ⚙️ **Backend API** | [Open API](https://e-commerce-two-azure-88.vercel.app/) |
+### 🛍️ Customer Experience
 
-## 💡 Key Features
+- Product discovery and smart search
+- Product details and responsive catalog UI
+- Cart and checkout
+- User authentication and account management
+- Order creation and order management
+- AI-assisted product discovery
+- Motion-driven interactions
 
-- 🤖 **AI shopping assistant** for conversational product discovery
-- 🔎 Smart product search and discovery
-- 👤 User authentication and account management
-- 🛒 Cart and checkout workflow
-- 📦 Order creation and order management
-- 🧑‍💼 Dedicated admin dashboard
-- 🖼️ Cloudinary-powered product image management
-- 💳 Stripe and Razorpay payment integrations
-- 📧 Newsletter and email functionality
-- 📱 Responsive customer-facing UI
-- ✨ Motion-driven interactions and polished product experience
-- 🔐 Environment-based configuration for production secrets
+### 🧑‍💼 Admin Dashboard
+
+A separate admin application provides operational workflows for:
+
+- Product management
+- Product image uploads
+- Order management
+- Store activity / inventory-oriented workflows
+- Protected admin access
+
+### 💳 Payments & Media
+
+- Stripe checkout integration
+- Razorpay integration
+- Server-side payment handling
+- Cloudinary product media
+- Multi-image product management
+
+### 🔐 Authentication & Backend
+
+- JWT authentication
+- bcrypt password hashing
+- Protected API routes
+- Express controllers / routes / models separation
+- Environment-based production secrets
+- Newsletter and transactional email functionality
+
+## 🖼️ Real UI + Architecture Preview
+
+<p align="center"><img src="./docs/frontend-demo.svg" alt="Forever storefront UI" width="49%" /><img src="./docs/admin-demo.svg" alt="Forever admin dashboard UI" width="49%" /></p>
 
 ## 🏗️ Architecture
 
 ```text
-                         ┌─────────────────────┐
-                         │   Customer Store     │
-                         │   React + Vite       │
-                         └──────────┬──────────┘
-                                    │
-                                    │ REST API
-                                    ▼
-                         ┌─────────────────────┐
-                         │    Express API      │
-                         │     Node.js         │
-                         └──────┬──────┬───────┘
-                                │      │
-                    ┌───────────┘      └────────────┐
-                    ▼                               ▼
-             ┌─────────────┐                 ┌─────────────┐
-             │   MongoDB   │                 │ Cloudinary  │
-             │   Mongoose  │                 │    Media    │
-             └─────────────┘                 └─────────────┘
-                                ▲
-                                │ REST API
-                         ┌──────┴──────────┐
-                         │  Admin Console  │
-                         │  React + Vite   │
-                         └─────────────────┘
+                  Customer Store
+                  React + Vite
+                       │
+                       │ REST / Axios
+                       ▼
+                   Express 5
+                ┌──────┼────────┐
+                ▼      ▼        ▼
+            MongoDB Cloudinary Gemini
+                │                 │
+                ├─ Users          └─ AI discovery
+                ├─ Products
+                ├─ Cart
+                └─ Orders
+                       │
+             ┌─────────┴─────────┐
+             ▼                   ▼
+          Stripe              Razorpay
+
+                  ▲
+                  │ REST / Axios
+                  │
+             Admin Dashboard
+                React + Vite
 ```
 
-## 🧰 Tech Stack
+## 🧰 Technology Stack
 
-### Frontend
+**Customer Frontend:** React 19 · Vite · React Router · Tailwind CSS · Axios · Framer Motion · Lucide React
 
-- **React 19** + **Vite**
-- React Router
-- Tailwind CSS
-- Axios
-- Framer Motion
-- Lucide React
-- EmailJS
+**Admin:** React · Vite · Tailwind CSS · Axios
 
-### Backend
+**Backend:** Node.js · Express 5 · MongoDB · Mongoose · JWT · bcrypt · Multer · Nodemailer
 
-- **Node.js** + **Express 5**
-- **MongoDB** + Mongoose
-- JWT authentication
-- bcrypt
-- Cloudinary
-- Stripe
-- Razorpay
-- Google Gemini APIs
-- Nodemailer
-- Multer
+**AI / Services:** Google Gemini · Stripe · Razorpay · Cloudinary · EmailJS
 
-### Admin
+**Deployment:** Vercel · GitHub
 
-- React + Vite
-- Tailwind CSS
-- Axios
-- Dedicated admin workflows for products and orders
+## 🎯 Interview Talking Points
 
-### Deployment
+- Monorepo with independently deployable frontend, admin and API applications
+- REST API organization using routes, controllers and models
+- JWT authentication and protected resources
+- Payment-provider integration and server-side handling
+- Cloudinary media architecture
+- Practical AI integration inside a commerce workflow
+- Production environment configuration and Vercel deployment
+- Responsive UI and admin/customer role separation
 
-- **Vercel** — frontend, admin, and backend deployed independently from the monorepo
-- GitHub — source control and branch-based deployment workflow
-
-## 📁 Project Structure
+## 📁 Structure
 
 ```text
 E-Commerce/
-├── frontend/             # Customer-facing React + Vite app
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
-├── admin/                # Admin React + Vite dashboard
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
-├── backend/              # Express API and server-side services
-│   ├── controllers/
-│   ├── models/
-│   ├── routes/
-│   ├── congifg/
-│   └── server.js
-│
-└── docs/                 # README product visuals
+├── frontend/       # Customer storefront
+├── admin/           # Admin dashboard
+├── backend/         # Express API
+└── docs/            # README product visuals
 ```
 
-## 🔌 API Areas
-
-The backend exposes REST endpoints for:
-
-- `/api/user` — authentication and user operations
-- `/api/product` — product operations
-- `/api/cart` — cart operations
-- `/api/order` — orders and payments
-- `/api/newsletter` — newsletter functionality
-- `/api/chat` — AI shopping assistant
-
-## 🔐 Environment Variables
-
-Secrets are intentionally **not committed to GitHub**.
-
-### Frontend
-
-```env
-VITE_BACKEND_URL=https://e-commerce-two-azure-88.vercel.app
-```
-
-### Admin
-
-```env
-VITE_BACKEND_URL=https://e-commerce-two-azure-88.vercel.app
-VITE_FRONTEND_URL=https://e-commerce-89x5.vercel.app
-```
-
-### Backend
-
-Configure the required server-side credentials in Vercel Environment Variables, including the appropriate MongoDB, JWT, Cloudinary, Gemini, payment, and email configuration.
-
-> Never commit real API keys, passwords, database credentials, or other production secrets.
-
-## 💻 Run Locally
-
-### 1. Clone
+## 🔑 Local Development
 
 ```bash
 git clone https://github.com/duttasirius/E-Commerce.git
 cd E-Commerce
+
+cd backend && npm install && npm run server
+# second terminal
+cd frontend && npm install && npm run dev
+# third terminal
+cd admin && npm install && npm run dev
 ```
 
-### 2. Backend
+Set MongoDB, JWT, Cloudinary, Gemini, payment and email credentials through environment variables. Never commit production secrets.
 
-```bash
-cd backend
-npm install
-npm run server
-```
+## 🌐 Production
 
-### 3. Frontend
-
-Open another terminal:
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-### 4. Admin
-
-Open another terminal:
-
-```bash
-cd admin
-npm install
-npm run dev
-```
-
-## ☁️ Deployment
-
-This repository is a monorepo deployed as three independent Vercel projects:
-
-| Project | Root Directory | Build | Output |
-| --- | --- | --- | --- |
-| Customer Store | `frontend` | `npm run build` | `dist` |
-| Admin Dashboard | `admin` | `npm run build` | `dist` |
-| Backend API | `backend` | Express/Vercel | — |
-
-The current deployment workflow uses the `development` branch.
-
-## 🎯 Engineering Highlights
-
-- **Monorepo architecture** with independently deployable customer, admin, and API applications
-- **AI integration** focused on a practical e-commerce use case rather than a standalone chatbot
-- **RESTful backend** organized into routes, controllers, models, and integrations
-- **Third-party service integration** across payments, media storage, email, and AI
-- **Production deployment** with environment-specific configuration and Vercel
-- **Responsive UI/UX** designed around real shopping workflows
+| Application | Deployment |
+|---|---|
+| Customer Store | Vercel |
+| Admin Dashboard | Vercel |
+| Backend API | Vercel |
 
 ## 📌 Recruiter Snapshot
 
-**What this project demonstrates:**
-
-> Full-stack React development · REST API design · MongoDB · Authentication · AI integration · Payments · Cloudinary · Admin systems · Responsive UI · Git/GitHub · Vercel deployment
-
-## 📄 License
-
-This project is for educational and development purposes.
+**Forever demonstrates:** React · Node · Express · MongoDB · REST APIs · authentication · AI integration · payments · Cloudinary · admin systems · responsive UI · monorepo architecture · production deployment.
